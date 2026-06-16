@@ -89,7 +89,8 @@ const FaqComponent = ({ questions }) => {
 
   return (
     <div  style={styles.container}>
-      <h1 style={styles.title}>Frequently Asked Question</h1>
+      <h1 style={styles.title}>Frequently Asked Questions (FAQs)
+</h1>
       
       <div style={styles.wrapper}>
         {questions.map((faq, index) => {

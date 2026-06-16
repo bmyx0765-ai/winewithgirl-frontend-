@@ -1,34 +1,40 @@
 "use client";
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faCheck,faCrown, faBriefcase, faMoon, faArrowRight, faLightbulb, faGear, faUserGear } from '@fortawesome/free-solid-svg-icons';
+import { faCheck, faCrown, faBriefcase, faMoon, faArrowRight, faLightbulb, faGear, faUserGear } from '@fortawesome/free-solid-svg-icons';
 import { faArrowRightLong } from '@fortawesome/free-solid-svg-icons';
 import BookNow from '@/components/BookNow';
 import FaqComponent from '@/components/FaqComponent';
 import BlogSection from '@/components/BlogSection';
+import BeautifulGirlsSection from '@/components/HomePage/BeautifulGirlsSection';
+import CategoriesSection from '@/components/HomePage/CategoriesSection';
+import FeaturesQualitiesSection from '@/components/HomePage/FeaturesQualitiesSection';
+import FunServicesSection from '@/components/HomePage/FunServicesSection';
+import BookingServiceSectionV2 from '@/components/HomePage/BookingServiceSectionV2';
+import IntroServiceSection from '@/components/HomePage/IntroServiceSection';
 
 const faqs = [
-        {
-            question: "How do I book an appointment?",
-            answer: "You can book an appointment by selecting a profile and contacting us via the provided phone number or WhatsApp. We will guide you through the availability and timing."
-        },
-        {
-            question: "Is my privacy guaranteed?",
-            answer: "Absolutely. We maintain 100% discretion and privacy for all our clients. No personal information is ever shared with third parties."
-        },
-        {
-            question: "Do you offer outcall and incall services?",
-            answer: "Yes, we provide both incall and outcall services depending on the city and specific companion availability. Please confirm during booking."
-        },
-        {
-            question: "What is expected from clients?",
-            answer: "We expect clients to be respectful, clear about their requirements, and punctual with the agreed timings and locations."
-        },
-        {
-            question: "Do you provide services for events or travel?",
-            answer: "Yes, many of our companions are available for travel and social events. Pricing and terms for these are discussed separately based on the duration."
-        }
-    ];
+  {
+    question: "What are the types of females does your call girl agency in Jaipur provide? ",
+    answer: "We are an experienced and professional call girls service in Jaipur, which has served more than thousands of clients in the past. Knowing the preferences of clients, we have come up with a large female portfolio, where you have airhostesses, housewives, college girls, high-profile VIP escorts, mature girls, independent call girls, Russian call girls, etc. Every client we have served has complimented our girls and us for the services they have provided."
+  },
+  {
+    question: "What are the rates for call girl service in Jaipur?",
+    answer: "There are females available at different prices. For example, you can book a housewife call girl in 5000rs, also, a russian call girl booking will cost about 20000 in the beginning. Every girl has a different price based on their quality and features. You contact our call girls service agent and share your preferences. He will share a portfolio where the girls match your preferences with their separate prices."
+  },
+  {
+    question: "Do you share photos of call girls before booking?",
+    answer: "Yes, we have a wide portfolio of different types of cal girls. Once you tell us about your needs, we will share the portfolio where the details and pictures of the girls are already shown. We promise to send the girls the same as you’ve selected from the portfolio. "
+  },
+  {
+    question: "Do you take care of the hygiene of call girls? ",
+    answer: "Yes, we do care about the hygiene and health of the call girls. Our females undergo regular medical check-ups, where we ensure that they are perfectly healthy to make physical contact with men. "
+  },
+  {
+    question: "Do you provide call girls in 5-star hotels?",
+    answer: "We have contacts at different 5-star hotels and luxury resorts, where our hot women serve clients. If you want a safe, private, and confidential luxury setup with call girls, then tell our agent about it. He will arrange your meeting, set up the romantic aesthetics and vibe, which makes you feel warmer, more comfortable, and more satisfied. "
+  }
+];
 
 const HomeHero = () => {
   const checkItems = [
@@ -338,22 +344,22 @@ const ExclusiveServices = () => {
 
 const WhyChooseUs = () => {
   const whyChooseData = [
-  {
-    title: "100% Safe & Discreet",
-    desc: "Your privacy is our top priority. We ensure complete confidentiality at every step.",
-    icon: faLightbulb
-  },
-  {
-    title: "Top Rated Escorts",
-    desc: "Verified profile, genuine photos & verified ratings - only the best companions to you.",
-    icon: faGear
-  },
-  {
-    title: "Available in your city",
-    desc: "Instant bookings across major cities with local models ready to meet discreetly.",
-    icon: faUserGear
-  }
-];
+    {
+      title: "100% Safe & Discreet",
+      desc: "Your privacy is our top priority. We ensure complete confidentiality at every step.",
+      icon: faLightbulb
+    },
+    {
+      title: "Top Rated Escorts",
+      desc: "Verified profile, genuine photos & verified ratings - only the best companions to you.",
+      icon: faGear
+    },
+    {
+      title: "Available in your city",
+      desc: "Instant bookings across major cities with local models ready to meet discreetly.",
+      icon: faUserGear
+    }
+  ];
   return (
     <section className="bg-white py-20 px-6">
       <div className="max-w-7xl mx-auto text-center">
@@ -387,56 +393,34 @@ const WhyChooseUs = () => {
 
 const CityMapSection = () => {
   const cities = [
-  { id: "01", name: "Mumbai Escorts", color: "text-[#C80036]", pinColor: "bg-[#C80036]", pos: "top-[40%] left-[18%]" },
-  { id: "02", name: "Chandigarh Escorts", color: "text-[#009DDC]", pinColor: "bg-[#009DDC]", pos: "top-[65%] left-[28%]" },
-  { id: "03", name: "Delhi Escorts", color: "text-[#800040]", pinColor: "bg-[#800040]", pos: "top-[30%] left-[48%]" },
-  { id: "04", name: "Nagpur Escorts", color: "text-[#8CC63F]", pinColor: "bg-[#8CC63F]", pos: "top-[58%] left-[52%]" },
-  { id: "05", name: "Kota Escorts", color: "text-[#F7941D]", pinColor: "bg-[#F7941D]", pos: "top-[35%] left-[68%]" },
-  { id: "06", name: "Surat Escorts", color: "text-[#0054A6]", pinColor: "bg-[#0054A6]", pos: "top-[68%] left-[82%]" },
-];
+    { id: "01", name: "Mumbai Escorts", color: "text-[#C80036]", pinColor: "bg-[#C80036]", pos: "top-[40%] left-[18%]" },
+    { id: "02", name: "Chandigarh Escorts", color: "text-[#009DDC]", pinColor: "bg-[#009DDC]", pos: "top-[65%] left-[28%]" },
+    { id: "03", name: "Delhi Escorts", color: "text-[#800040]", pinColor: "bg-[#800040]", pos: "top-[30%] left-[48%]" },
+    { id: "04", name: "Nagpur Escorts", color: "text-[#8CC63F]", pinColor: "bg-[#8CC63F]", pos: "top-[58%] left-[52%]" },
+    { id: "05", name: "Kota Escorts", color: "text-[#F7941D]", pinColor: "bg-[#F7941D]", pos: "top-[35%] left-[68%]" },
+    { id: "06", name: "Surat Escorts", color: "text-[#0054A6]", pinColor: "bg-[#0054A6]", pos: "top-[68%] left-[82%]" },
+  ];
   return (
     <section className="bg-white py-20 px-6 overflow-hidden">
       <div className="max-w-7xl mx-auto text-center">
-        
+
         {/* Heading Section */}
         <h2 className="text-[32px] md:text-[42px] font-bold mb-4 tracking-tight">
           <span className="text-[#C80036]">ESCORTS</span> Available across top cities in India
         </h2>
         <p className="text-gray-600 max-w-4xl mx-auto text-[16px] mb-16 leading-relaxed">
-          We provide discreet and premium companionship services across major cities in India. 
+          We provide discreet and premium companionship services across major cities in India.
           Choose your preferred location and find the right company for your time.
         </p>
 
         {/* Map Container */}
         <div className="relative w-full max-w-5xl mx-auto aspect-[16/9] md:aspect-[2/1]">
           {/* World Map Background (Light Blue/Grey) */}
-          <img 
-            src="/world-map-vector.jpg" 
-            alt="Map" 
-            className="w-full h-full object-cover opacity-100" 
+          <img
+            src="/world-map-vector.jpg"
+            alt="Map"
+            className="w-full h-full object-cover opacity-100"
           />
-
-          {/* Dynamic City Markers */}
-          {/* {cities.map((city) => (
-            <div 
-              key={city.id} 
-              className={`absolute ${city.pos} transition-transform hover:scale-110 cursor-pointer`}
-            > */}
-              {/* City Label */}
-              {/* <p className={`text-[12px] md:text-[18px] font-bold mb-2 whitespace-nowrap ${city.color}`}>
-                {city.id}. {city.name}
-              </p> */}
-              
-              {/* Pin Icon with Number */}
-              {/* <div className="relative flex flex-col items-center">
-                <div className={`w-10 h-10 md:w-14 md:h-14 ${city.pinColor} rounded-full flex items-center justify-center text-white font-bold text-lg md:text-xl shadow-lg relative z-10`}>
-                  {city.id} */}
-                  {/* Pin Point Tip */}
-                  {/* <div className={`absolute bottom-[-6px] w-4 h-4 ${city.pinColor} rotate-45 -z-10`} />
-                </div>
-              </div>
-            </div>
-          ))} */}
         </div>
       </div>
     </section>
@@ -445,17 +429,17 @@ const CityMapSection = () => {
 
 const Testimonials = () => {
   const testimonialData = [
-  { id: 1, name: "Raghu Raj Meena", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#C80036]" },
-  { id: 2, name: "Tapuu Shah", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#F2A154]" },
-  { id: 3, name: "Dhruv Soni", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#0020C2]" },
-  { id: 4, name: "Shashi Kant", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#D1741E]" },
-  { id: 5, name: "Naman Soni", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#0020C2]" },
-  { id: 6, name: "Aaditya Kumar", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#8B001A]" },
-];
+    { id: 1, name: "Raghu Raj Meena", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#C80036]" },
+    { id: 2, name: "Tapuu Shah", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#F2A154]" },
+    { id: 3, name: "Dhruv Soni", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#0020C2]" },
+    { id: 4, name: "Shashi Kant", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#D1741E]" },
+    { id: 5, name: "Naman Soni", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#0020C2]" },
+    { id: 6, name: "Aaditya Kumar", text: "Had a wonderful evening in Delhi - everything was smooth, respectful and as expected", bgColor: "bg-[#8B001A]" },
+  ];
   return (
     <section className="bg-[#FDF2F4] py-20 px-6 font-sans">
       <div className="max-w-7xl mx-auto">
-        
+
         {/* Header */}
         <div className="text-center mb-16">
           <h2 className="text-[32px] md:text-[40px] font-bold text-black mb-4">
@@ -469,8 +453,8 @@ const Testimonials = () => {
         {/* Dynamic Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
           {testimonialData.map((item) => (
-            <div 
-              key={item.id} 
+            <div
+              key={item.id}
               className="bg-white rounded-xl p-6 flex items-start gap-4 shadow-[0_4px_20px_rgba(0,0,0,0.05)] border border-gray-100"
             >
               {/* Dynamic Avatar (First Letter) */}
@@ -502,91 +486,127 @@ const Testimonials = () => {
   );
 };
 
-// const BlogSection = () => {
-//   const blogData = [
-//   {
-//     id: 1,
-//     title: "How to Chosse the right Companion",
-//     excerpt: "Tips for finding the perfect match in your society.",
-//     image: "/blog.jpg" // Place your images in public folder
-//   },
-//   {
-//     id: 2,
-//     title: "Romantic Spots in Delhi to visit",
-//     excerpt: "Tips for finding the perfect match in your society.",
-//     image: "/blog.jpg"
-//   },
-//   {
-//     id: 3,
-//     title: "Safety tips for comapnion Experiences",
-//     excerpt: "Tips for finding the perfect match in your society.",
-//     image: "/blog.jpg"
-//   }
-// ];
-//   return (
-//     <section className="bg-white py-20 px-6 font-sans">
-//       <div className="max-w-7xl mx-auto">
-        
-//         {/* Section Heading */}
-//         <div className="text-center mb-16">
-//           <h2 className="text-[32px] md:text-[40px] font-bold text-black">
-//             Latest from our <span className="text-[#C80036]">Blogs</span>
-//           </h2>
-//         </div>
 
-//         {/* Blog Grid */}
-//         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-//           {blogData.map((blog) => (
-//             <div 
-//               key={blog.id} 
-//               className="bg-white rounded-lg overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.08)] border border-gray-100 group cursor-pointer"
-//             >
-//               {/* Image Container */}
-//               <div className="relative h-56 overflow-hidden">
-//                 <img 
-//                   src={blog.image} 
-//                   alt={blog.title} 
-//                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
-//                 />
-//               </div>
-
-//               {/* Content */}
-//               <div className="p-6">
-//                 <h3 className="text-[#C80036] text-[20px] font-bold leading-tight mb-3 group-hover:underline">
-//                   {blog.title}
-//                 </h3>
-//                 <p className="text-gray-600 text-[15px] leading-relaxed">
-//                   {blog.excerpt}
-//                 </p>
-//               </div>
-//             </div>
-//           ))}
-//         </div>
-
-//         {/* View All Button (Same as Testimonials) */}
-//         <div className="flex justify-center">
-//           <button className="bg-[#C80036] hover:bg-[#a0002b] text-white px-10 py-3 rounded-lg flex items-center gap-3 transition-all active:scale-95 shadow-[0_4px_15px_rgba(196,2,52,0.3)]">
-//             <span className="text-[16px] font-semibold">View All Blogs</span>
-//             <FontAwesomeIcon icon={faArrowRight} className="text-sm" />
-//           </button>
-//         </div>
-
-//       </div>
-//     </section>
-//   );
-// };
 
 export default function Home() {
   return <>
     <HomeHero />;
     <SearchBar />
+    <IntroServiceSection />
     <CompanionGrid />;
+    <div className="w-full max-w-6xl mx-auto overflow-x-auto rounded-3xl border border-pink-100 shadow-lg ">
+      <table className="w-full bg-white">
+        <thead>
+          <tr className="bg-gradient-to-r from-pink-600 to-pink-500 text-white">
+            <th className="px-6 py-4 text-left font-semibold">Name</th>
+            <th className="px-6 py-4 text-left font-semibold">Age</th>
+            <th className="px-6 py-4 text-left font-semibold">Height</th>
+            <th className="px-6 py-4 text-left font-semibold">Figure</th>
+            <th className="px-6 py-4 text-left font-semibold">Location</th>
+            <th className="px-6 py-4 text-left font-semibold">
+              Starting Rate (2 hrs)
+            </th>
+            <th className="px-6 py-4 text-left font-semibold">Speciality</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          {[
+            {
+              name: "Priya Sharma",
+              age: 24,
+              height: "5'6\"",
+              figure: "34-28-34",
+              location: "South Jaipur",
+              rate: "₹10,000",
+              speciality: "Massage & GFE",
+            },
+            {
+              name: "Ananya Kaur",
+              age: 26,
+              height: "5'7\"",
+              figure: "36-30-36",
+              location: "Central Jaipur",
+              rate: "₹12,000",
+              speciality: "Dinner Dates & Overnight",
+            },
+            {
+              name: "Neha Patel",
+              age: 23,
+              height: "5'5\"",
+              figure: "34-26-34",
+              location: "Airport Area",
+              rate: "₹9,000",
+              speciality: "Role Play & Fun",
+            },
+            {
+              name: "Sophia Roy",
+              age: 28,
+              height: "5'8\"",
+              figure: "35-29-35",
+              location: "Luxury Hotels",
+              rate: "₹15,000",
+              speciality: "VIP & Celebrity Style",
+            },
+            {
+              name: "Riya Malhotra",
+              age: 25,
+              height: "5'6\"",
+              figure: "34-27-34",
+              location: "West Jaipur",
+              rate: "₹11,000",
+              speciality: "Sensual Massage",
+            },
+          ].map((girl, index) => (
+            <tr
+              key={index}
+              className="border-b border-gray-100 hover:bg-pink-50 transition-colors"
+            >
+              <td className="px-6 py-5 font-semibold text-gray-900">
+                {girl.name}
+              </td>
+
+              <td className="px-6 py-5 text-gray-600">
+                {girl.age}
+              </td>
+
+              <td className="px-6 py-5 text-gray-600">
+                {girl.height}
+              </td>
+
+              <td className="px-6 py-5 text-gray-600">
+                {girl.figure}
+              </td>
+
+              <td className="px-6 py-5 text-gray-600">
+                {girl.location}
+              </td>
+
+              <td className="px-6 py-5">
+                <span className="inline-flex px-3 py-1 rounded-full bg-pink-100 text-pink-600 font-semibold">
+                  {girl.rate}
+                </span>
+              </td>
+
+              <td className="px-6 py-5 text-gray-600">
+                {girl.speciality}
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+    <BeautifulGirlsSection />
+    <CategoriesSection />
     <ExclusiveServices />
+    <FeaturesQualitiesSection />
     <WhyChooseUs />
+    <FunServicesSection />
     <CityMapSection />
+    <BookingServiceSectionV2 />
     <Testimonials />
     <BlogSection />
     <BookNow />
-    <FaqComponent title="Frequently Asked Questions" questions={faqs} />
+    <FaqComponent title="Frequently Asked Questions (FAQs)" questions={faqs} />
   </>
 }

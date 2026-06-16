@@ -106,12 +106,12 @@ const Footer = () => {
         <p className="text-sm text-gray-100 font-light tracking-wide">
           © {currentYear} All rights reserved. Designed by {' '}
           <a 
-            href="https://bynix.in" 
+            href="https://girlswithwine.com/" 
             target="_blank" 
             rel="noopener noreferrer" 
             className="underline hover:text-white"
           >
-            Bynix Technology
+            Wine With Girl 
           </a>
         </p>
       </div>
